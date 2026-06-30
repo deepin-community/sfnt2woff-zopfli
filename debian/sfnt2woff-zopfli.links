@@ -1,0 +1,5 @@
+usr/bin/sfnt2woff-zopfli usr/bin/sfnt2woff
+usr/bin/woff2sfnt-zopfli usr/bin/woff2sfnt
+
+usr/share/man/man1/sfnt2woff-zopfli.1 usr/share/man/man1/sfnt2woff.1
+usr/share/man/man1/woff2sfnt-zopfli.1 usr/share/man/man1/woff2sfnt.1
