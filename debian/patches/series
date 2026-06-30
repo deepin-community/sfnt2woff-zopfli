@@ -1,1 +1,2 @@
-0001-Patch-Makefile-to-honor-CFLAGS-and-CPPFLAGS.patch
+20.patch
+Conform-to-the-tpyes-of-ZopfliCompress-API.patch

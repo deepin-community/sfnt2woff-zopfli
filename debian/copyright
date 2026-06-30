@@ -37,38 +37,13 @@ Comment:
  His changes are released under the same conditions of the Mozilla code,
  as specified in the README.md.
 
-Files:
- blocksplitter.c
- blocksplitter.h
- cache.c
- cache.h
- deflate.c
- deflate.h
- gzip_container.c
- gzip_container.h
- hash.c
- hash.h
- katajainen.c
- katajainen.h
- lz77.c
- lz77.h
- squeeze.c
- squeeze.h
- tree.c
- tree.h
- util.c
- util.h
- zlib_container.c
- zlib_container.h
- zopfli.h
- zopfli_bin.c
- zopfli_lib.c
+Files: zopfli/*
 Copyright: 2011-2013, Google Inc.
 License: Apache-2.0
 Comment: Google's zopfli implementation
 
 Files: debian/*
-Copyright: 2018, Paride Legovini <pl@ninthfloor.org>
+Copyright: 2018-2022, Paride Legovini <paride@debian.org>
 License: gnu-simple-permissive-license
  Copying and distribution of this file, with or without modification,
  are permitted in any medium without royalty provided the copyright
